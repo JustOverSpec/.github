@@ -20,7 +20,7 @@ Want to see how your agent handles that? Open the SeemsFine repository in your c
 
 [Start a salon app](https://github.com/JustOverSpec/seemsfine#start-a-salon-app) · [Work with a coding agent](https://github.com/JustOverSpec/seemsfine/blob/main/docs/pages/skills.md)
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/Smidge-horizontal-on-dark.svg"><img alt="Smidge" src="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/Smidge-horizontal-on-light.svg" width="280"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/Smidge-horizontal-on-dark.svg"><img alt="Smidge" src="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/Smidge-horizontal-on-light.svg" width="207"></picture>
 
 *A little help keeping it together.*
 
