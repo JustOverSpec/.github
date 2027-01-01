@@ -8,7 +8,7 @@ I've spent more than two decades in enterprise technology, working across infras
 
 I've seen the best and worst of enterprise software.
 
-JustOverSpec is my attempt to take the best of that experience and leave the baggage at the door.
+JustOverSpec takes the best of that experience and leaves the baggage at the door.
 
 ## What matters here
 
