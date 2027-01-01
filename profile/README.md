@@ -32,6 +32,6 @@ Writing code is easy. Deciding what deserves to exist is the interesting part.
 
 *Vibe-coded. Suspiciously well engineered.*
 
-An agent-first TypeScript framework for building web applications with Bun, Hono, Zod and SQLite.
+A batteries-included application framework that makes it easier for agents to develop quality applications.
 
 [Developer guide](https://github.com/JustOverSpec/seemsfine/tree/main/docs) · [Examples](https://github.com/JustOverSpec/seemsfine/tree/main/examples) · [Contributing](https://github.com/JustOverSpec/seemsfine/blob/main/CONTRIBUTING.md)
