@@ -1,37 +1,41 @@
-# JustOverSpec
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/JustOverSpec-horizontal-on-dark.svg"><img alt="JustOverSpec" src="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/JustOverSpec-horizontal-on-light.svg" width="420"></picture>
 
-**A little more engineering than strictly necessary.**
+**Keep the vibe. Lose the guesswork.**
 
-JustOverSpec is a collection of open-source projects built by one person with the help of AI agents.
+Your AI coding agent built a booking app in an afternoon. Lovely. What happens when two people book the same slot?
 
-I've spent more than two decades in enterprise technology, working across infrastructure, cloud, security, identity, architecture and integration. I've been on both sides of the table, from designing and owning business-critical platforms to advising large organisations on how to build theirs.
+JustOverSpec builds open-source tools for people who make web apps with AI. They give you and your agent a shared starting point for how your app works, how it looks and how to check what happens when things get awkward.
 
-I've seen the best and worst of enterprise software.
-
-JustOverSpec takes the best of that experience and leaves the baggage at the door.
-
-## What matters here
-
-**Simplicity.** Code should be easy to understand, easy to reason about and easy to change. Complexity has to earn its place.
-
-**Flexibility.** Good software accommodates different ways of working without making everyone pay for every possible use case.
-
-**Sensible defaults.** The obvious thing should work out of the box. When you need something different, you should be able to change it without fighting the framework.
-
-## Built with AI
-
-I'm interested in how far one person can take software development with increasingly capable AI agents.
-
-The agents do much of the implementation, testing and independent review. I bring the experience, architectural direction, judgement and a healthy suspicion of unnecessary abstraction.
-
-Writing code is easy. Deciding what deserves to exist is the interesting part.
-
-## Projects
-
-### [SeemsFine](https://github.com/JustOverSpec/seemsfine)
+## [<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/SeemsFine-horizontal-on-dark.svg"><img alt="SeemsFine" src="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/SeemsFine-horizontal-on-light.svg" width="280"></picture>](https://github.com/JustOverSpec/seemsfine)
 
 *Vibe-coded. Suspiciously well engineered.*
 
-A batteries-included application framework that makes it easier for agents to develop quality applications.
+SeemsFine is a web application framework designed for coding agents. Describe the records your app needs and how they relate to each other. SeemsFine handles the routine work of storing them and making them available through an API.
 
-[Developer guide](https://github.com/JustOverSpec/seemsfine/tree/main/docs) · [Examples](https://github.com/JustOverSpec/seemsfine/tree/main/examples) · [Contributing](https://github.com/JustOverSpec/seemsfine/blob/main/CONTRIBUTING.md)
+That leaves you and your agent to work out the rules that make your app yours. In the example salon, a stylist can only take one booking at a time. Cancelling frees up the slot and keeps the original booking on file.
+
+Want to see how your agent handles that? Open the SeemsFine repository in your coding tool and try this prompt.
+
+> Show me what happens when two people try to book the same stylist at the same time. Run the tests, then show me what changes when the first person cancels.
+
+[Start a salon app](https://github.com/JustOverSpec/seemsfine#start-a-salon-app) · [Work with a coding agent](https://github.com/JustOverSpec/seemsfine/blob/main/docs/pages/skills.md)
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/Smidge-horizontal-on-dark.svg"><img alt="Smidge" src="https://raw.githubusercontent.com/JustOverSpec/.github/main/profile/images/Smidge-horizontal-on-light.svg" width="280"></picture>
+
+*A little help keeping it together.*
+
+Smidge is a collection of reusable React components with a live design guide. You can try out a control, see it in a complete screen and give your agent a working example to follow.
+
+Pick a theme and make it your own. When you ask for a new screen, your agent can use the same controls, layouts and styling you’ve already chosen. By screen twelve, it still looks like the app you started with.
+
+In the salon example, Smidge gives customers a way to choose a service, pick a stylist and check availability. SeemsFine handles the booking.
+
+Open the same slot in two tabs. Book it in one, then try the other. Only one appointment gets through.
+
+## A little more engineering than strictly necessary.
+
+I’ve spent more than two decades working across infrastructure, cloud, security, identity, architecture and integration. I’ve seen the best and worst of enterprise software. JustOverSpec is my attempt to keep the useful bits and leave the baggage at the door.
+
+I build these tools with AI agents. They do much of the implementation, testing and independent review. I decide how the pieces fit together, question the results and occasionally ask why we need quite so many pieces.
+
+SeemsFine and Smidge are the first two. I’ve got a few more ideas about what deserves a little extra engineering.
